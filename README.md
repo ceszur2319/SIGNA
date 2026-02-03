@@ -71,3 +71,6 @@ export default defineConfig([
   },
 ])
 ```
+## SIGNA MVP
+Initial MVP for browser-based hand gesture detection using MediaPipe.
+
